@@ -58,7 +58,7 @@ class SshEngine(private val logger: (String) -> Unit) {
                 ): Array<String> = Array(prompt?.size ?: 1) { acc.pass }
             }
 
-            s.socketFactory = createSocketFactory(cfg, acc.host, port)
+            s.setSocketFactory(createSocketFactory(cfg, acc.host, port))
             logger("SSH: Handshake & autentikasi...")
             s.connect(12_000)
             session = s
