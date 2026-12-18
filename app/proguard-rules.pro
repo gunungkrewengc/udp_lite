@@ -1,0 +1,6 @@
+-keep class hev.htproxy.TProxyService { *; }
+-keep class com.jcraft.jsch.** { *; }
+-dontwarn com.jcraft.jsch.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.ietf.jgss.**
+-dontwarn java.lang.invoke.**
